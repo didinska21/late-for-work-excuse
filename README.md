@@ -26,7 +26,8 @@ scores, each pair's deciding criterion, and the selection reasoning.
 
 ## How to run
 
-Requires Python 3 and its standard library.
+Requires Python 3 and its standard library. No network, no randomness, no
+arguments — the same line is written on every run.
 
 ```sh
 python3 main.py
